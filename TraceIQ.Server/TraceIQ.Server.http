@@ -1,0 +1,6 @@
+@TraceIQ.Server_HostAddress = http://localhost:5207
+
+GET {{TraceIQ.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
